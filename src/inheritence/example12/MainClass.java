@@ -11,13 +11,13 @@ public class MainClass {
 
         ArrayList<Employee> employees = new ArrayList<>();
 
-        employees.add(new Manager("Suzuki", 350000));
-        employees.add(new Intern("Yamada", 200000));
-        employees.add(new Employee("Taira", 600000));
+        employees.add(new Manager("Suzuki", 50000));
+        employees.add(new Manager("Yamada", 30000));
+        employees.add(new Intern("Taira", 60000));
 
 
         for (Employee employee : employees) {
-            System.out.println("Name: " + employee.getName() + ", Salary: " +employee.getSalary());
+            System.out.println("Name: " + employee.getName() + ", Salary: " + employee.getSalary());
         }
     }
 }
