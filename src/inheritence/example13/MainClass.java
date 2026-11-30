@@ -12,7 +12,52 @@ public class MainClass {
 
         /// создали 4 разных обьекта с одного класса. по парам у них состав одинаковая.
 
+        boolean check0 = false;
+        if (johnDoeSong.equals(johnDoeSong)) { //не имеете ли дело с одним и тем же объектом
+            check0 = true;
+        }
 
+        boolean check1 = false;
+        if (theRockBandSong.equals(johnDoeSong) &&
+                johnDoeSong.equals((Object) theRockBandSong)) {
+            check1 = true;
+        }
+
+        boolean check2 = false;
+        if (!rapSong.equals(42)) {
+            check2 = true;
+        }
+
+        boolean check3 = false;
+        if (!theRockBandSong.equals(null)) { //не была ли передана в метод equals(Object) пустая ссылка null вместо объекта
+            check3 = true;
+        }
+
+        boolean check4 = true;
+        if (richardRoeSong.equals(johnDoeSong)) { //Поскольку базово метод equals(Object) принимает в качестве аргумента объекты любых классов, дальше требуется проверить, что в него передан экземпляр нужного
+            check4 = false;
+        }
+
+        boolean check5 = false;
+        Song popularSong = new Song("Popular Song", "The Rock Band", "John Doe");
+        if (popularSong.equals(theRockBandSong) && theRockBandSong.equals(johnDoeSong) && popularSong.equals(johnDoeSong)) {
+            check5 = true;
+        }
+
+        boolean check6 = true;
+        boolean result = rapSong.equals(richardRoeSong);
+        for (int i = 0; i < 10; i++) {
+            if (rapSong.equals(richardRoeSong) != result) {
+                check6 = false;
+            }
+        }
+
+        if (check0 && check1 && check2 &&
+                check3 && check4 && check5 && check6) {
+            System.out.println("Поздравляем! Метод equals реализован верно.");
+        } else {
+            System.out.println("Что-то здесь не так. Подумайте над реализацией ещё немного.");
+        }
 
     }
 }
