@@ -58,7 +58,6 @@ public class MainClass {
         } else {
             System.out.println("Что-то здесь не так. Подумайте над реализацией ещё немного.");
         }
-
     }
 }
 
