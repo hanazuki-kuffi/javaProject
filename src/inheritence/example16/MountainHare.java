@@ -28,5 +28,4 @@ public class MountainHare {
                 "color = " + color + ".";
 
     }
-
 }
