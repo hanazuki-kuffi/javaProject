@@ -12,8 +12,30 @@ public class Main {
 
 //        System.out.println(MAX_STUDENT_IN_THE_GROUP);
 
-        summary();
+//        summary();
+
+//        name();
+
+        Season season = Season.SUMMER;
+        System.out.println(season.name());
+
+
     }
+
+    public enum Season {
+
+        WINTER,
+        SPRING,
+        SUMMER,
+        AUTUMN;
+
+    }
+
+//    public static void printSeasons() {
+//        for (Season currentSeason : Season.values()) {
+//            System.out.println(currentSeason);
+//        }
+//    }
 
     public static void  summary() {
 
@@ -28,4 +50,8 @@ public class Main {
         System.out.println(area);
 
     }
+
+
+
+
 }
