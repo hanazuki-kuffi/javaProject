@@ -4,23 +4,26 @@ public class Main {
 
 //    static final int MAX_STUDENT_IN_THE_GROUP = 30;
 
+//    private static String greeting = "Hello";
+    String greeting = "Hello";
+
     public static void main(String[] args) {
 
 //         final String planet;
-//
 //         planet = "Earth";
-
 //        System.out.println(MAX_STUDENT_IN_THE_GROUP);
-
 //        summary();
-
 //        name();
-
-        Season season = Season.SUMMER;
-        System.out.println(season.name());
-
-
+//        Season season = Season.SUMMER;
+//        System.out.println(season.name());
+//        System.out.println(getGreeting());
+//        Main main = new Main();
+//        System.out.println(main.greeting);
     }
+
+//    public static String getGreeting() {
+//        return greeting;
+//    }
 
     public enum Season {
 
