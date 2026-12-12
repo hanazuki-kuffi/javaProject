@@ -9,6 +9,12 @@ public class Main {
 
     public static void main(String[] args) {
 
+        final int year;
+        year = 1995;
+//        year = 2004; //java: variable year might already have been assigned
+
+
+
 //         final String planet;
 //         planet = "Earth";
 //        System.out.println(MAX_STUDENT_IN_THE_GROUP);
@@ -17,13 +23,46 @@ public class Main {
 //        Season season = Season.SUMMER;
 //        System.out.println(season.name());
 //        System.out.println(getGreeting());
+
 //        Main main = new Main();
 //        System.out.println(main.greeting);
+//
+//        Main main = new Main();
+//        System.out.println(main.square(5));
+
+//        square(5); // java: non-static method square(int) cannot be referenced from a static context
+
+        System.out.println(isWeekend(DayOfWeek.SATURDAY));
+        System.out.println(isWeekend(DayOfWeek.MONDAY));
+
+
+    }
+    enum DayOfWeek {
+
+        MONDAY,
+        TUESDAY,
+        WEDNESDAY,
+        THURSDAY,
+        FRIDAY,
+        SATURDAY,
+        SUNDAY;
+    }
+    static boolean isWeekend(DayOfWeek day) {
+
+        if (day == DayOfWeek.SATURDAY || day == DayOfWeek.SUNDAY) {
+            return true;
+        }
+        return false;
     }
 
 //    public static String getGreeting() {
 //        return greeting;
 //    }
+
+    int square(int x) {
+        int squareNum = x * x;
+        return squareNum;
+    }
 
     public enum Season {
 
@@ -33,6 +72,9 @@ public class Main {
         AUTUMN;
 
     }
+
+
+
 
 //    public static void printSeasons() {
 //        for (Season currentSeason : Season.values()) {
