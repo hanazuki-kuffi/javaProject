@@ -7,20 +7,20 @@ public class Forest {
     private static String season;
 
     public static String getSeason() {
-        return getSeason();
+        return season;
     }
 
-    public static String setSeason(String newSeason) {
+    public static void setSeason(String newSeason) {
         season = newSeason;
 
         if (season.equals("зима")) {
-            return MountainHare.setColor("белый");
+             MountainHare.setColor("белый");
         } else {
-            return MountainHare.setColor("серо-рыжий");
+             MountainHare.setColor("серо-рыжий");
         }
     }
 
-    public void printHares(List<MountainHare> list) {
+    public static void printHares(List<MountainHare> list) {
         for (MountainHare hare : list) {
             System.out.println(hare);
         }

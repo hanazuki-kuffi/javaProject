@@ -5,7 +5,6 @@ import java.util.List;
 public class App {
     public static void main(String[] args) {
 
-        Forest forest = new Forest();
 
         List<MountainHare> hares = List.of(
                 new MountainHare(4, 4.4, 120),
@@ -17,13 +16,12 @@ public class App {
         Forest.setSeason("лето");
 
         System.out.println("Список зайцев:");
-        forest.printHares(hares);
+        Forest.printHares(hares);
 
         System.out.println("В лесу зима!");
         Forest.setSeason("зима");
 
         System.out.println("Список зайцев:");
-        forest.printHares(hares);
+        Forest.printHares(hares);
     }
-
 }

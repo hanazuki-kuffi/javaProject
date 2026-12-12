@@ -13,6 +13,18 @@ public class MountainHare {
         this.jumpLength = jumpLength;
     }
 
+    public int getAge() {
+        return age;
+    }
+
+    public double getWeight() {
+        return weight;
+    }
+
+    public int getJumpLength() {
+        return jumpLength;
+    }
+
     public static String setColor(String color) {
 
         return MountainHare.color = color;
