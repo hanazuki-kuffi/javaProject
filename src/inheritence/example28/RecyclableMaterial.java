@@ -19,14 +19,17 @@ public class RecyclableMaterial {
     }
 
     public int getCode() {
+
         return code;
     }
 
     public MaterialType getType() {
+
         return type;
     }
 
     public boolean isRecyclable() {
+
         return isRecyclable;
     }
 
