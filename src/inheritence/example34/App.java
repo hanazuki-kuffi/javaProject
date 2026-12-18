@@ -4,7 +4,9 @@ public class App {
 
     static void main(String[] args) {
 
-//        for (Visa)
+        for (VisaType type : VisaType.values()) {
+            System.out.println(type.name() + " -> " + type);
+        }
     }
 }
 
@@ -12,9 +14,18 @@ enum VisaType {
 
     CLASSIC, GOLD, PLATINUM;
 
-//    @Override
-//    public String toString() {
-//       return
-//    }
+    @Override
+    public String toString() {
 
+        switch (this) {
+
+            case CLASSIC:
+                return "Classic";
+            case GOLD:
+                return "Gold";
+            case PLATINUM:
+                return "Platinum";
+        }
+        return "";
+    }
 }
