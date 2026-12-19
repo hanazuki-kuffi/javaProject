@@ -1,6 +1,7 @@
 package inheritence.example28;
 
 import java.util.*;
+import java.util.concurrent.Callable;
 
 public class App {
 
@@ -11,31 +12,36 @@ public class App {
 
     public static void main(String[] args) {
 
+
         Scanner scanner = new Scanner(System.in);
         printMenu();
 
         String commandValue = scanner.nextLine();
 
-        if (commandValue.equals("MAP")) {
-            System.out.println(mapLink);
-        }
-        else if (commandValue.equals("RECYCLABILITY")) {
-            System.out.println("Введите код переработки: ");
-            int code = scanner.nextInt();
-            isRecycled(code);
-        }
-        else if (commandValue.equals("BONUS")) {
-            System.out.println("Введите количество вторсырья, кг: ");
-            int weight_recycled_materials = scanner.nextInt();
-            if (weight_recycled_materials < 10) {
-                System.out.println("коэффициент 10");
-                System.out.println("Количество бонусных баллов: " + weight_recycled_materials * 10);
-            }
-            else {
-                System.out.println("коэффициент 15");
-                System.out.println("Количество бонусных баллов: " + weight_recycled_materials * 15);
-            }
 
+        switch (ChatCommand.valueOf(commandValue)) {
+
+            case MAP:
+                System.out.println(mapLink);
+                break;
+
+            case RECYCLABILITY:
+                System.out.println("Введите код переработки: ");
+                int code = scanner.nextInt();
+                isRecycled(code);
+                break;
+
+            case BONUS:
+                System.out.println("Введите количество вторсырья, кг: ");
+                int weight_recycled_materials = scanner.nextInt();
+                if (weight_recycled_materials < 10) {
+                    System.out.println("коэффициент 10");
+                    System.out.println("Количество бонусных баллов: " + weight_recycled_materials * 10);
+                } else {
+                    System.out.println("коэффициент 15");
+                    System.out.println("Количество бонусных баллов: " + weight_recycled_materials * 15);
+                }
+                break;
         }
 
     }
