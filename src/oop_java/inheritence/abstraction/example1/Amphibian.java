@@ -6,6 +6,12 @@ public abstract class Amphibian {
 
     protected String color;
 
+//    public abstract String getColor();
+
+    public String getColor() {
+        return color;
+    }
+
     public Amphibian(String color) {
         this.color = color;
     }
@@ -24,9 +30,15 @@ class Frog extends Amphibian {
         super("Green");
     }
 
+
     @Override
     public void move() {
         System.out.println("Я передвигаюсь по суше прыжками.");
+    }
+
+    @Override
+    public String getColor() {
+        return color;
     }
 }
 
@@ -34,6 +46,11 @@ class Toad extends Amphibian {
 
     public Toad() {
         super("Brown");
+    }
+
+    @Override
+    public String getColor() {
+        return color;
     }
 
     @Override
