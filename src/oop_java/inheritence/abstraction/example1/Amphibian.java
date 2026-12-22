@@ -4,7 +4,14 @@ import classses_and_objects.example_1.example_2.TakeTwo;
 
 public abstract class Amphibian {
 
+    protected String color;
+
+    public Amphibian(String color) {
+        this.color = color;
+    }
+
     public void eat() {
+
         System.out.println("Кушаю насекомых");
     }
 
@@ -12,6 +19,10 @@ public abstract class Amphibian {
 }
 
 class Frog extends Amphibian {
+
+    public Frog() {
+        super("Green");
+    }
 
     @Override
     public void move() {
@@ -21,13 +32,18 @@ class Frog extends Amphibian {
 
 class Toad extends Amphibian {
 
+    public Toad() {
+        super("Brown");
+    }
+
     @Override
     public void move() {
+
         System.out.println("Я важно хожу.");
     }
 }
 
-class main {
+class Main {
     static void main(String[] args) {
 //        Amphibian amphibian = new Amphibian(); // Amphibian is abstract; cannot be instantiated
 
