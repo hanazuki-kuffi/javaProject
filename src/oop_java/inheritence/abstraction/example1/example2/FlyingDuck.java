@@ -2,12 +2,12 @@ package oop_java.inheritence.abstraction.example1.example2;
 
 public class FlyingDuck extends Duck {
 
-    @Override
-    public String getName() {
-        return "Я - обычная утка. Кря!";
+    public FlyingDuck() {
+        super("Я утка");
     }
 
     public void fly() {
+
         System.out.println("Лечу куда хочу.");
     }
 

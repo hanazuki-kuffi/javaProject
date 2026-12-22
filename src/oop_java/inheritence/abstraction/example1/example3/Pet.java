@@ -1,0 +1,24 @@
+package oop_java.inheritence.abstraction.example1.example3;
+
+public abstract class Pet {
+
+    protected String voice;
+
+    public Pet(String voice) {
+       this.voice = voice;
+    }
+
+    public void sleep() {
+        System.out.println("Сплю");
+    }
+
+    public void play() {
+        System.out.println("Играю");
+    }
+
+    public String giveVoice() {
+        return voice;
+    }
+
+
+}
