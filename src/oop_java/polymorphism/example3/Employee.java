@@ -1,9 +1,9 @@
 package oop_java.polymorphism.example3;
 
-public interface Employee extends SoftwareDeveloper {
+public interface Employee {
 
     void work();
 
-    void getSalary();
+    double getSalary();
 
 }
