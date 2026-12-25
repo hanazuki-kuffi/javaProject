@@ -6,6 +6,9 @@ public class App {
         Pet pet = new Cat();
         pet.play();
         pet.eat();
+
+        Pet dog = new Dog();
+
         Mammal mammal = new Cat();
         mammal.giveMilk();
         mammal.eat();
