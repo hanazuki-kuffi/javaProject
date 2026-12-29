@@ -3,9 +3,9 @@ package oop_java.abstraction.example3;
 public class App {
     static void main(String[] args) {
 
-        Cat cat = new Cat("Miu");
+        Cat cat = new Cat();
         cat.catchMouse();
-        cat.giveVoice();
+        cat.getVoice();
 
         Dog dog = new Dog();
         dog.bringStick();

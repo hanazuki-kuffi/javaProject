@@ -10,7 +10,7 @@ public abstract class Pet {
         this.pawsCount = pawsCount;
     }
 
-    public String giveVoice() {
+    public String getVoice() {
         return voice;
     }
 
