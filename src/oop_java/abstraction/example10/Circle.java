@@ -10,6 +10,7 @@ public class Circle implements Figure {
 
     @Override
     public double getArea() {
+
         return Math.PI * r * r;
     }
 }
