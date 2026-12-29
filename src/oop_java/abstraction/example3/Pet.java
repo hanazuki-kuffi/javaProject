@@ -2,11 +2,12 @@ package oop_java.abstraction.example3;
 
 public abstract class Pet {
 
-    protected String voice;
+    private String voice;
     private int pawsCount;
 
-    public Pet(String voice) {
+    public Pet(String voice, int pawsCount) {
         this.voice = voice;
+        this.pawsCount = pawsCount;
     }
 
     public String giveVoice() {
@@ -15,10 +16,6 @@ public abstract class Pet {
 
     public int getPawsCount(){
         return pawsCount;
-    }
-
-    public void setPawsCount(int pawsCount) {
-        this.pawsCount = pawsCount;
     }
 
     public void sleep() {

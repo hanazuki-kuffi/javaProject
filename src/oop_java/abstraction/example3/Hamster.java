@@ -3,7 +3,7 @@ package oop_java.abstraction.example3;
 public class Hamster extends Pet{
 
     public Hamster() {
-        super("hamster");
+        super("hamster", 4);
     }
 
     public void hideFood() {

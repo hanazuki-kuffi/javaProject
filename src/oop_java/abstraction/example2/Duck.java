@@ -4,6 +4,7 @@ public abstract class Duck {
     protected String name;
 
     public Duck(String name){
+
         this.name = name;
     }
 
