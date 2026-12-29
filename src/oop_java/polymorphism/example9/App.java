@@ -9,8 +9,8 @@ public class App {
         Cheetah cheetah = new Cheetah();
         Doctor doctorAibolit = new Doctor();
 
-//        doctorAibolit.healCheetah();
-//        doctorAibolit.healTiger();
-//        doctorAibolit.healLion();
+        doctorAibolit.healCat(lion);
+        doctorAibolit.healCat(tiger);
+        doctorAibolit.healCat(cheetah);
     }
 }
