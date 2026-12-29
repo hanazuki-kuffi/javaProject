@@ -17,7 +17,7 @@ public class CalendarApp implements NoteBook {
     @Override
     public void deleteNote(int index) {
 
-        if (index != notes.size() - 1) {
+        if (index >= 0 && index < notes.size() ) {
             System.out.println("Неверный индекс для удаления заметки");
         }
         else {

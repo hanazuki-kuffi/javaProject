@@ -8,6 +8,7 @@ public class App {
         noteBook.addNote("Зайти в магазин после работы.");
         noteBook.addNote("Позвонить маме.");
 
-        noteBook.deleteNote(2);
+        noteBook.deleteNote(0);
+
     }
 }
